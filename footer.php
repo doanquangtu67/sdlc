@@ -1,0 +1,1 @@
+<div class="text-center text-light">Copyright &copy; 2026 HCMUT. All rights reserved.</div>
